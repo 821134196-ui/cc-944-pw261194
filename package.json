@@ -1,0 +1,20 @@
+{
+  "name": "cluster-port-broker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Host-port allocator for cluster jobs that never hands out a port whose holder is merely unreachable",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "port-broker": "bin/port-broker.js"
+  },
+  "scripts": {
+    "simulate": "node bin/port-broker.js simulate",
+    "demo": "node bin/port-broker.js simulate",
+    "serve": "node bin/serve.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}
